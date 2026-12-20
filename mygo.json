@@ -20,7 +20,7 @@
       }
     }
   },
-  "copyright": "Copyright (c) 2026 freelxs. Released under the MIT License.",
+  "copyright": "Copyright (c) 2026 freelxs. Released under the MIT + NO CLAUDE License (MITNC-1.0).",
   "linux": {
     "depends": {
       "deb": [
